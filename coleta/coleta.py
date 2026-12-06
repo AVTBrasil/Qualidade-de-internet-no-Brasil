@@ -6,8 +6,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 if os.geteuid() != 0:
-    raise SystemExit("Rode como root: sudo .venv/bin/python coleta/coleta.py")
-
+    raise SystemExit(
+        "Rode como root:\n"
+        "  dentro de coleta/: sudo ../.venv/bin/python coleta.py\n"
+        "  na raiz do projeto: sudo .venv/bin/python coleta/coleta.py"
+    )
 # Caminho fixo a partir da raiz do projeto, não importa de onde você rode
 RAIZ = Path(__file__).resolve().parent.parent
 ARQUIVO = RAIZ / "dados" / "brutos" / "dados_brutos.csv"
