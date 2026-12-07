@@ -1,0 +1,4 @@
+,Meu coletor (%),Anatel RQUAL (%),Diferença (p.p.)
+Latência ≤ 80 ms (IND5),83.289,74.432,8.856
+Jitter ≤ 40 ms (IND6),98.538,90.172,8.366
+Perda ≤ 2% (IND7),95.245,94.077,1.167

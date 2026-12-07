@@ -1,4 +1,5 @@
 .venv/
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
+.ipynb_checkpoints/dados/anatel/Tabela_CSV_Indicadores_RQUAL.csv
+dados/anatel/Tabela_CSV_Indicadores_RQUAL.csv
